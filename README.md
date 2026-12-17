@@ -27,6 +27,6 @@ No checklist guarantees monetization.
 
 ## Contribute
 Issues and pull requests welcome: better checks, other platforms, translations. Keep it honest: no
-evasion or detection-dodging tips.
+evasion or detection-dodging tips. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 License: MIT
